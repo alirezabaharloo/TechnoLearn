@@ -1,0 +1,25 @@
+# --- Python / Django ---
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+.venv/
+venv/
+backend/media/
+backend/staticfiles/
+
+# --- Node / Vite / React ---
+node_modules/
+dist/
+frontend/dist/
+*.local
+.DS_Store
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+
+# --- Logs ---
+*.log
